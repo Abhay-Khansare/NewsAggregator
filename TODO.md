@@ -1,0 +1,4 @@
+- [x] Update client/src/index.css for modern color template
+- [x] Update client/src/components/AllNews.jsx to change layout to flex and reduce gaps
+- [x] Update client/src/components/TopHeadlines.jsx to change layout to flex and reduce gaps
+- [x] Run the app to verify changes

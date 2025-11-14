@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* Optional custom global variables */
+:root {
+  --transition-speed: 0.3s;
+}
+
+body {
+  @apply bg-gray-100 dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-500 font-sans;
+}
+
